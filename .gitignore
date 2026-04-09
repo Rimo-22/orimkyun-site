@@ -1,0 +1,27 @@
+# ORIM KYUN — .gitignore
+
+# System
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Agent / internal docs (not for public repo)
+_agents/
+
+# Temporary
+*.tmp
+*.log
+*.bak
+*~
+
+# Source design files (keep out of live repo)
+*.psd
+*.ai
+*.fig
+*.sketch

@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Official website of Orim Kyun — science fiction author. Discover KUSTODOINY." />
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="Orim Kyun — Official Author Website" />
+  <meta property="og:description" content="Twelve worlds. Ancient systems. Silent awakenings." />
+  <meta property="og:image" content="assets/emblem/emblem-main.png" />
+  <meta property="og:url" content="https://orimkyun.com" />
+  <meta property="og:type" content="website" />
+
+  <title>Orim Kyun — Official Author Website</title>
+  <link rel="icon" href="favicon.ico" type="image/x-icon" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══ NAVIGATION ═══ -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#hero" class="nav-logo">
+        <img src="assets/emblem/emblem-main.png" alt="Orim Kyun" class="nav-emblem" />
+      </a>
+      <ul class="nav-links">
+        <li><a href="#book"   data-i18n="nav.book">Book</a></li>
+        <li><a href="#media"  data-i18n="nav.media">Media</a></li>
+        <li><a href="#author" data-i18n="nav.author">Author</a></li>
+        <li><a href="#contact" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+      <div class="nav-lang">
+        <button class="lang-btn active" onclick="setLang('en')" data-lang="en">EN</button>
+        <button class="lang-btn" onclick="setLang('de')" data-lang="de">DE</button>
+        <button class="lang-btn" onclick="setLang('ua')" data-lang="ua">UA</button>
+        <button class="lang-btn" onclick="setLang('fr')" data-lang="fr">FR</button>
+        <button class="lang-btn" onclick="setLang('ru')" data-lang="ru">RU</button>
+        <button class="lang-btn" onclick="setLang('es')" data-lang="es">ES</button>
+      </div>
+      <button class="nav-hamburger" id="hamburger" aria-label="Menu">&#9776;</button>
+    </div>
+  </nav>
+
+  <!-- ═══ HERO ═══ -->
+  <section id="hero">
+    <div class="hero-bg">
+      <img src="assets/backgrounds/hero-main.jpg" alt="" class="hero-bg-img" />
+      <div class="hero-overlay"></div>
+    </div>
+    <div class="hero-content">
+      <img src="assets/emblem/emblem-main.png" alt="Orim Kyun emblem" class="hero-emblem" />
+      <h1 class="hero-name" data-i18n="hero.name">Orim Kyun</h1>
+      <p class="hero-role" data-i18n="hero.role">Science Fiction Author</p>
+      <p class="hero-tagline" data-i18n="hero.tagline">Twelve worlds. Ancient systems. Silent awakenings.</p>
+      <a href="#book" class="btn-primary" id="hero-cta" data-i18n="hero.cta">Discover the Book</a>
+    </div>
+  </section>
+
+
+  <!-- ═══ BOOK ═══ -->
+  <section id="book">
+    <div class="section-inner book-layout">
+      <div class="book-cover-col">
+        <img src="assets/books/kustodoiny/cover-de.jpg" alt="KUSTODOINY" class="book-cover" id="book-cover-img" />
+      </div>
+      <div class="book-text-col">
+        <span class="section-label" data-i18n="book.section">Book</span>
+        <h2 class="book-title" data-i18n="book.title">KUSTODOINY</h2>
+        <p class="book-desc" data-i18n="book.description">KUSTODOINY is a science fiction novel that opens the way into a larger world of twelve planets, forgotten systems, and forces that continue to shape human destiny in silence. Through mystery, scale, and atmosphere, the novel invites the reader into a universe where inheritance, memory, and awakening are inseparable.</p>
+        <a href="#" class="btn-primary" id="book-cta" data-i18n="book.cta" target="_blank" rel="noopener">View the Book</a>
+        <div id="waitlist-wrap" class="waitlist-wrap" style="display:none">
+          <h3 class="waitlist-heading" data-i18n="waitlist.heading">Get notified when the book is available in this language.</h3>          <form class="waitlist-form" action="https://formspree.io/f/mjgpdbwe" method="POST" id="waitlist-form">
+            <input type="hidden" name="_subject" value="Waitlist — Orim Kyun" />
+            <input type="hidden" name="language" id="waitlist-lang" value="en" />
+            <div class="waitlist-row">
+              <input type="email" name="email" class="waitlist-input"
+                     placeholder="Your email address" data-i18n-placeholder="waitlist.placeholder" required />
+              <button type="submit" class="btn-primary waitlist-btn" data-i18n="waitlist.button">Notify me</button>
+            </div>
+            <label class="waitlist-consent">
+              <input type="checkbox" name="consent" id="waitlist-consent-cb" />
+              <span class="waitlist-consent-label" data-i18n="waitlist.consent">I agree to receive one notification about the book’s release.</span>
+            </label>
+            <p class="waitlist-microtext" data-i18n="waitlist.microtext">No promotional emails. No newsletters. Your email is never shared with third parties.</p>
+            <p class="waitlist-privacy-link"><a id="waitlist-privacy-link" href="privacy-policy.html" data-i18n="privacy.label" style="font-size:12px;opacity:0.65;">Privacy Policy</a></p>
+          </form>
+          <p class="waitlist-success" id="waitlist-success" style="display:none"
+             data-i18n="waitlist.success">Thank you. We will notify you as soon as it is available.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ MEDIA ═══ -->
+  <section id="media">
+    <div class="section-inner">
+      <span class="section-label" data-i18n="media.section">Media</span>
+      <p class="media-intro" data-i18n="media.intro">Selected visual and video material.</p>
+      <div class="media-grid">
+        <div class="media-card media-card-video">
+          <div class="media-video-wrap">
+            <iframe
+              id="yt-trailer"
+              src="https://www.youtube.com/embed/43EBU-mqbJg?rel=0&modestbranding=1&cc_load_policy=1&hl=en"
+              title="KUSTODOINY — Official Trailer"
+              frameborder="0"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen
+              loading="lazy"
+            ></iframe>
+          </div>
+          <p class="media-card-title" data-i18n="media.trailer.title">Official Trailer</p>
+        </div>
+        <div class="media-card media-card-channel">
+          <div class="media-channel-inner">
+            <img src="assets/emblem/emblem-main.png" alt="Orim Kyun" class="media-channel-emblem" />
+            <p class="media-channel-text" data-i18n="media.channel.text">More videos on the official channel</p>
+            <a href="https://www.youtube.com/@OrimKyun" target="_blank" rel="noopener noreferrer"
+               class="btn-primary media-channel-btn" data-i18n="media.channel.btn">Visit Channel</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ═══ AUTHOR ═══ -->
+  <section id="author">
+    <div class="section-inner author-layout">
+      <div class="author-text-col">
+        <span class="section-label" data-i18n="author.section">Author</span>
+        <h2 class="author-name" data-i18n="author.name">Orim Kyun</h2>
+        <p class="author-bio" data-i18n="author.bio">Orim Kyun is a science fiction author whose work explores worlds shaped by hidden systems, memory, silence, and transformation. Through a dark and cinematic literary style, the author builds immersive fictional spaces where mystery and scale remain central. KUSTODOINY marks the beginning of that official world.</p>
+      </div>
+      <div class="author-visual-col">
+        <div class="author-emblem-wrap">
+          <img src="assets/emblem/emblem-main.png" alt="" class="author-emblem" />
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ CONTACT ═══ -->
+  <section id="contact">
+    <div class="section-inner contact-inner">
+      <span class="section-label" data-i18n="contact.section">Contact</span>
+      <p class="contact-line" data-i18n="contact.line">For official inquiries and communication.</p>
+      <a href="mailto:contact@orimkyun.com" class="contact-email">contact@orimkyun.com</a>
+      <div class="contact-links">
+        <a href="https://www.youtube.com/@OrimKyun" target="_blank" rel="noopener noreferrer"
+           class="contact-social-link" aria-label="YouTube">
+          <svg width="22" height="16" viewBox="0 0 22 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M21.543 2.502A2.76 2.76 0 0 0 19.607.553C17.896 0 11 0 11 0S4.104 0 2.393.553A2.76 2.76 0 0 0 .457 2.502C0 4.224 0 8 0 8s0 3.776.457 5.498a2.76 2.76 0 0 0 1.936 1.949C4.104 16 11 16 11 16s6.896 0 8.607-.553a2.76 2.76 0 0 0 1.936-1.949C22 11.776 22 8 22 8s0-3.776-.457-5.498zM8.8 11.429V4.571L14.52 8 8.8 11.429z" fill="currentColor"/>
+          </svg>
+          YouTube
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer id="footer">
+    <div class="footer-inner">
+      <p class="footer-copy">© Orim Kyun 2026</p>
+      <nav class="footer-nav">
+        <a href="#book"    data-i18n="nav.book">Book</a>
+        <a href="#media"   data-i18n="nav.media">Media</a>
+        <a href="#author"  data-i18n="nav.author">Author</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+        <span class="footer-divider">|</span>
+        <a href="impressum.html">Impressum</a>
+        <span class="footer-divider">|</span>
+        <a href="datenschutz.html" id="footer-datenschutz" style="display:none">Datenschutz</a>
+        <a href="privacy-policy.html" id="footer-privacy" style="display:none"></a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
