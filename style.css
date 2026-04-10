@@ -586,3 +586,124 @@ h1, h2, h3 {
   outline-offset: 2px;
   border-radius: 2px;
 }
+
+/* ══ MOBILE FIX — iOS Safari + всі екрани до 480px ══ */
+
+/* Safari viewport fix */
+@supports (-webkit-touch-callout: none) {
+  .hero-section, #hero {
+    min-height: -webkit-fill-available;
+  }
+}
+
+@media (max-width: 480px) {
+
+  /* ── NAV ── */
+  .nav-inner {
+    flex-wrap: nowrap;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 16px;
+    height: 60px;
+  }
+  .nav-logo { flex-shrink: 0; }
+  .nav-emblem { width: 36px; height: 36px; }
+  .nav-hamburger {
+    display: block !important;
+    margin-left: auto;
+    font-size: 22px;
+    padding: 8px;
+    color: var(--text-main);
+    background: none;
+    border: none;
+    cursor: pointer;
+  }
+  .nav-links, .nav-lang { display: none; }
+
+  /* ── HERO ── */
+  #hero {
+    min-height: 100svh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  .hero-content {
+    padding: 80px 20px 40px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+  }
+  .hero-emblem { width: 72px; height: 72px; margin-bottom: 20px; }
+  .hero-name   { font-size: 28px; letter-spacing: 0.06em; margin-bottom: 8px; }
+  .hero-role   { font-size: 13px; margin-bottom: 12px; }
+  .hero-tagline { font-size: 14px; line-height: 1.6; margin-bottom: 28px; max-width: 300px; }
+
+  /* ── BOOK ── */
+  .book-layout {
+    grid-template-columns: 1fr !important;
+    gap: 24px;
+  }
+  .book-cover-col {
+    display: flex;
+    justify-content: center;
+  }
+  .book-cover {
+    max-width: 200px !important;
+    width: 100% !important;
+    border-radius: 8px;
+  }
+  .book-text-col { padding: 0; }
+  .book-title { font-size: 22px; }
+  .book-desc  { font-size: 14px; line-height: 1.7; }
+
+  /* ── MEDIA ── */
+  .media-grid {
+    grid-template-columns: 1fr !important;
+    gap: 16px;
+  }
+  .media-channel-emblem { width: 48px !important; }
+  .media-channel-inner  { padding: 24px 16px; }
+  .media-channel-text   { font-size: 14px; }
+
+  /* ── AUTHOR ── */
+  .author-layout {
+    grid-template-columns: 1fr !important;
+    gap: 24px;
+  }
+  .author-visual-col { display: none !important; }
+  .author-name { font-size: 22px; }
+  .author-bio  { font-size: 14px; line-height: 1.7; }
+
+  /* ── CONTACT ── */
+  .contact-inner { text-align: center; }
+  .contact-email { font-size: 15px; word-break: break-all; }
+  .contact-links { justify-content: center; }
+
+  /* ── WAITLIST ── */
+  .waitlist-row { flex-direction: column; }
+  .waitlist-input { min-width: unset; width: 100%; }
+  .waitlist-btn   { width: 100%; text-align: center; }
+  .waitlist-heading { font-size: 15px; }
+
+  /* ── FOOTER ── */
+  .footer-inner {
+    flex-direction: column;
+    gap: 12px;
+    text-align: center;
+    padding: 24px 16px;
+  }
+  .footer-nav {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 8px;
+    font-size: 11px;
+  }
+
+  /* ── SECTIONS ── */
+  .section-inner { padding: 0 16px; }
+  .section-label { font-size: 11px; }
+
+}
