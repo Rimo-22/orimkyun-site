@@ -747,7 +747,25 @@ h1, h2, h3 {
 .author-photo-col {
   position: sticky;
   top: 100px;
-  padding-top: 88px; /* вирівнювання верху фото з початком тексту біографії */
+  padding-top: 88px;
+}
+
+/* На мобільному — скасовуємо desktop padding повністю */
+@media (max-width: 900px) {
+  .author-photo-col {
+    position: static !important;
+    padding-top: 0 !important;
+    max-width: 380px;
+    margin: 0 auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .author-photo-col {
+    max-width: 100% !important;
+    padding-top: 0 !important;
+    margin: 0 !important;
+  }
 }
 
 .author-photo {
@@ -779,12 +797,8 @@ h1, h2, h3 {
 
 /* Mobile */
 @media (max-width: 480px) {
-  .author-photo-col {
-    max-width: 100%;
-    margin: 0;
-  }
   .author-photo {
-    max-height: 55vh;          /* не займає весь екран */
+    max-height: 55vh;
     width: 100%;
     border-radius: 4px;
   }
