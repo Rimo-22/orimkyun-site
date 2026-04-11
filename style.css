@@ -764,10 +764,11 @@ h1, h2, h3 {
 @media (max-width: 900px) {
   .author-layout {
     grid-template-columns: 1fr;
-    gap: 36px;
+    gap: 20px;     /* менший відступ між текстом і фото */
   }
   .author-photo-col {
     position: static;
+    padding-top: 0 !important; /* скасовуємо desktop padding */
     max-width: 380px;
     margin: 0 auto;
   }
