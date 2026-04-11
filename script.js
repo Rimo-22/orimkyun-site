@@ -109,10 +109,23 @@ function setLang(lang) { applyLang(lang); localStorage.setItem('ok-lang', lang);
 
 const hamburger = document.getElementById('hamburger');
 const navbar    = document.getElementById('navbar');
-hamburger.addEventListener('click', () => navbar.classList.toggle('nav-open'));
+
+hamburger.addEventListener('click', (e) => {
+  e.stopPropagation();
+  navbar.classList.toggle('nav-open');
+});
+
+// Закриття меню при кліку на посилання
 document.querySelectorAll('.nav-links a').forEach(l =>
   l.addEventListener('click', () => navbar.classList.remove('nav-open'))
 );
+
+// Закриття меню при кліку поза navbar
+document.addEventListener('click', (e) => {
+  if (navbar.classList.contains('nav-open') && !navbar.contains(e.target)) {
+    navbar.classList.remove('nav-open');
+  }
+});
 window.addEventListener('scroll', () => {
   navbar.style.background = window.scrollY > 60 ? 'rgba(7,9,12,0.97)' : 'rgba(7,9,12,0.88)';
 }, { passive: true });
