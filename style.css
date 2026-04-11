@@ -692,7 +692,7 @@ h1, h2, h3 {
   }
   .author-visual-col { display: none !important; }
   .author-name { font-size: 22px; }
-  .author-bio  { font-size: 14px; line-height: 1.7; }
+  .author-bio  { font-size: 14px; line-height: 1.85; }
 
   /* ── CONTACT ── */
   .contact-inner { text-align: center; }
@@ -733,4 +733,58 @@ h1, h2, h3 {
   width: 100%;
   font-size: 15px;
   letter-spacing: 0.12em;
+}
+
+/* ══ AUTHOR PHOTO ══ */
+
+/* Desktop layout: текст зліва, фото справа — дзеркально до BUCH */
+.author-layout {
+  grid-template-columns: 1.4fr 1fr;
+  gap: 64px;
+  align-items: start;
+}
+
+.author-photo-col {
+  position: sticky;
+  top: 100px;
+  padding-top: 88px; /* вирівнювання верху фото з початком тексту біографії */
+}
+
+.author-photo {
+  width: 100%;
+  max-height: 445px;           /* трохи менше — фото не конкурує з ім'ям */
+  object-fit: cover;
+  object-position: center top; /* лице залишається в кадрі */
+  border-radius: 6px;
+  display: block;
+  box-shadow: 0 12px 48px rgba(0,0,0,0.5);
+}
+
+/* Tablet */
+@media (max-width: 900px) {
+  .author-layout {
+    grid-template-columns: 1fr;
+    gap: 36px;
+  }
+  .author-photo-col {
+    position: static;
+    max-width: 380px;
+    margin: 0 auto;
+  }
+  .author-photo {
+    max-height: 420px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .author-photo-col {
+    max-width: 100%;
+    margin: 0;
+  }
+  .author-photo {
+    max-height: 55vh;          /* не займає весь екран */
+    width: 100%;
+    border-radius: 4px;
+  }
 }
