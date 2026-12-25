@@ -803,3 +803,122 @@ h1, h2, h3 {
     border-radius: 4px;
   }
 }
+
+/* ══ CONTACT PAGE ══ */
+.contact-page {
+  max-width: 620px;
+  margin: 0 auto;
+  padding: 140px 64px 100px;
+}
+.contact-title {
+  font-size: 32px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--accent-gold);
+  margin: 10px 0 14px;
+}
+.contact-intro {
+  font-size: 15px;
+  color: var(--text-muted);
+  line-height: 1.75;
+  margin-bottom: 40px;
+}
+
+/* Felder */
+.contact-form { display: block; }
+.cf-field { display: block; margin-bottom: 22px; }
+.cf-label {
+  display: block;
+  font-family: 'Arial', sans-serif;
+  font-size: 11px;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--accent-gold);
+  margin-bottom: 8px;
+}
+
+.cf-input, .cf-select, .cf-textarea {
+  width: 100%;
+  background: var(--bg-surface);
+  border: 1px solid rgba(201,168,106,0.3);
+  border-radius: var(--radius-btn);
+  color: var(--text-main);
+  font-family: 'Arial', sans-serif;
+  font-size: 14px;
+  padding: 13px 16px;
+  outline: none;
+  transition: border-color var(--transition);
+  box-sizing: border-box;
+}
+.cf-textarea { resize: vertical; min-height: 140px; line-height: 1.6; }
+.cf-select { cursor: pointer; appearance: none; }
+.cf-select option { background: #0e1116; color: var(--text-main); }
+.cf-input:focus, .cf-select:focus, .cf-textarea:focus { border-color: var(--accent-gold); }
+
+.cf-btn { margin-top: 6px !important; }
+.cf-btn:disabled { cursor: wait; }
+
+/* Honeypot — fuer Menschen unsichtbar */
+.cf-hp {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.cf-privacy {
+  font-size: 12px;
+  color: var(--text-muted);
+  opacity: 0.7;
+  line-height: 1.6;
+  margin-top: 16px;
+}
+.cf-privacy a {
+  color: var(--accent-gold);
+  border-bottom: 1px solid rgba(201,168,106,0.3);
+}
+.cf-privacy a:hover { border-color: var(--accent-gold); }
+
+.cf-success {
+  font-size: 15px;
+  color: var(--accent-gold);
+  font-style: italic;
+  line-height: 1.6;
+  padding: 18px 0;
+}
+.cf-error {
+  font-size: 14px;
+  color: #d98b7a;
+  line-height: 1.6;
+  padding: 14px 0;
+}
+
+.cf-direct {
+  margin-top: 44px;
+  padding-top: 24px;
+  border-top: 1px solid rgba(201,168,106,0.12);
+  font-size: 14px;
+  color: var(--text-muted);
+}
+.cf-direct a {
+  color: var(--accent-gold);
+  border-bottom: 1px solid rgba(201,168,106,0.3);
+  margin-left: 6px;
+}
+.cf-direct a:hover { border-color: var(--accent-gold); }
+
+@media (max-width: 600px) {
+  .contact-page { padding: 110px 20px 80px; }
+  .contact-title { font-size: 26px; }
+}
+
+/* Button zur Kontaktseite im Contact-Abschnitt */
+.contact-form-btn {
+  display: block;
+  width: fit-content;
+  margin: 26px auto 0 !important;
+  font-size: 12px !important;
+  padding: 11px 28px !important;
+}

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en" data-lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact Orim Kyun — reader messages, press inquiries, rights and translation requests." />
+  <meta name="robots" content="index, follow" />
+
+  <meta property="og:title" content="Contact — Orim Kyun" />
+  <meta property="og:description" content="Reader messages, press inquiries, rights and translation requests." />
+  <meta property="og:image" content="assets/emblem/emblem-main.png" />
+  <meta property="og:url" content="https://orimkyun.com/contact" />
+  <meta property="og:type" content="website" />
+
+  <title>Contact — Orim Kyun</title>
+  <link rel="icon" href="favicon.ico" type="image/x-icon" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ═══ NAVIGATION ═══ -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <img src="assets/emblem/emblem-main.png" alt="Orim Kyun" class="nav-emblem" />
+      </a>
+      <ul class="nav-links">
+        <li><a href="index.html#book"    data-i18n="nav.book">Book</a></li>
+        <li><a href="index.html#media"   data-i18n="nav.media">Media</a></li>
+        <li><a href="index.html#author"  data-i18n="nav.author">Author</a></li>
+        <li><a href="index.html#contact" data-i18n="nav.contact">Contact</a></li>
+      </ul>
+      <div class="nav-lang">
+        <button class="lang-btn active" onclick="setLang('en')" data-lang="en">EN</button>
+        <button class="lang-btn" onclick="setLang('de')" data-lang="de">DE</button>
+        <button class="lang-btn" onclick="setLang('ua')" data-lang="ua">UA</button>
+        <button class="lang-btn" onclick="setLang('fr')" data-lang="fr">FR</button>
+        <button class="lang-btn" onclick="setLang('ru')" data-lang="ru">RU</button>
+        <button class="lang-btn" onclick="setLang('es')" data-lang="es">ES</button>
+      </div>
+      <button class="nav-hamburger" id="hamburger" aria-label="Menu">&#9776;</button>
+    </div>
+  </nav>
+
+  <main class="contact-page">
+    <h1 class="contact-title" data-i18n="contact.title">Contact</h1>
+    <p class="contact-intro" data-i18n="contact.intro">For reader messages, press inquiries and rights requests.</p>
+
+    <form class="contact-form" id="contact-form" action="https://formspree.io/f/mvkrdzrg" method="POST">
+      <input type="hidden" name="language" id="contact-lang" value="en" />
+      <input type="hidden" name="_subject" id="contact-subject-line" value="Kontakt — Orim Kyun" />
+      <input type="text" name="_gotcha" class="cf-hp" tabindex="-1" autocomplete="off" aria-hidden="true" />
+
+      <label class="cf-field">
+        <span class="cf-label" data-i18n="contact.label.name">Name</span>
+        <input type="text" name="name" class="cf-input" required autocomplete="name" />
+      </label>
+
+      <label class="cf-field">
+        <span class="cf-label" data-i18n="contact.label.email">E-mail</span>
+        <input type="email" name="email" class="cf-input" required autocomplete="email" />
+      </label>
+
+      <label class="cf-field">
+        <span class="cf-label" data-i18n="contact.label.subject">Subject</span>
+        <select name="subject" id="contact-subject" class="cf-select">
+          <option value="Reader" data-i18n="contact.subject.reader">Reader message</option>
+          <option value="Press"  data-i18n="contact.subject.press">Press &amp; media</option>
+          <option value="Rights" data-i18n="contact.subject.rights">Rights &amp; translation</option>
+          <option value="Other"  data-i18n="contact.subject.other">Other</option>
+        </select>
+      </label>
+
+      <label class="cf-field">
+        <span class="cf-label" data-i18n="contact.label.message">Message</span>
+        <textarea name="message" class="cf-textarea" rows="7" required></textarea>
+      </label>
+
+      <button type="submit" class="btn-primary cf-btn" data-i18n="contact.button">Send message</button>
+
+      <p class="cf-privacy">
+        <span data-i18n="contact.privacy.note">Your details are used only to answer your message.</span>
+        <a href="privacy-policy.html" id="contact-privacy-link">Privacy Policy</a>
+      </p>
+    </form>
+
+    <p class="cf-success" id="contact-success" style="display:none" data-i18n="contact.success">Thank you. Your message has been sent.</p>
+    <p class="cf-error" id="contact-error" style="display:none" data-i18n="contact.error">The message could not be sent. Please write directly to contact@orimkyun.com.</p>
+
+    <p class="cf-direct">
+      <span data-i18n="contact.direct">Or write directly:</span>
+      <a href="mailto:contact@orimkyun.com">contact@orimkyun.com</a>
+    </p>
+  </main>
+
+  <footer id="footer">
+    <div class="footer-inner">
+      <p class="footer-copy">© Orim Kyun 2026</p>
+      <nav class="footer-nav">
+        <a href="impressum.html">Impressum</a>
+        <span class="footer-divider">|</span>
+        <a href="datenschutz.html" id="footer-datenschutz" style="display:none">Datenschutz</a>
+        <a href="privacy-policy.html" id="footer-privacy" style="display:none"></a>
+      </nav>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
