@@ -922,3 +922,39 @@ h1, h2, h3 {
   font-size: 12px !important;
   padding: 11px 28px !important;
 }
+
+/* ══ BUCHBESCHREIBUNG: Absaetze, Serien-Notiz, zwei Buttons ══ */
+
+.book-desc-p {
+  margin: 0 0 0.95em;
+}
+.book-desc-p:last-child {
+  margin-bottom: 0;
+}
+
+.book-series-note {
+  font-style: italic;
+  font-size: 14px;
+  line-height: 1.75;
+  color: var(--text-muted);
+  opacity: 0.9;
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid rgba(201,168,106,0.12);
+}
+
+.book-cta-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 26px;
+}
+.book-cta-row .btn-primary {
+  margin-top: 0 !important;
+}
+
+@media (max-width: 480px) {
+  .book-cta-row { flex-direction: column; }
+  .book-cta-row .btn-primary { width: 100%; text-align: center; }
+  .book-series-note { font-size: 13px; }
+}
